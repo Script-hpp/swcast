@@ -1,0 +1,62 @@
+{
+  "model": "swcast-kp-baseline-v0",
+  "model_variant": "fallback",
+  "run_start": "2026-12-23T03:18:26.483159Z",
+  "inputs_last_data_time": "2026-12-23T03:00:00Z",
+  "l1_valid": false,
+  "l1_fallback_reason": "ValueError: Duplicate timestamps found in live SWPC wind data after filtering for active=True.",
+  "l1_source": null,
+  "l1_density_2h_mean": null,
+  "l1_speed_2h_mean": null,
+  "features": {
+    "1": {
+      "persistence": 1.0,
+      "recurrence": 2.333,
+      "climatology": 0.12054794520547946,
+      "l1_bz_gsm": NaN,
+      "l1_by_gsm": NaN,
+      "l1_speed": NaN,
+      "l1_dyn_pressure": NaN,
+      "l1_newell": NaN
+    },
+    "2": {
+      "persistence": 1.0,
+      "recurrence": 4.667,
+      "climatology": 0.12054794520547946,
+      "l1_bz_gsm": NaN,
+      "l1_by_gsm": NaN,
+      "l1_speed": NaN,
+      "l1_dyn_pressure": NaN,
+      "l1_newell": NaN
+    },
+    "3": {
+      "persistence": 1.0,
+      "recurrence": 3.667,
+      "climatology": 0.12054794520547946,
+      "l1_bz_gsm": NaN,
+      "l1_by_gsm": NaN,
+      "l1_speed": NaN,
+      "l1_dyn_pressure": NaN,
+      "l1_newell": NaN
+    }
+  },
+  "artifacts_sha256": "41fecf0d96c3b799c24ce8cf0ec467976008cc2acf46b800eb5f9b89b4586e40",
+  "issue_time": "earliest verified RFC-3161 timestamp of this file (PREREGISTRATION \u00a76)",
+  "targets": [
+    {
+      "date": "2026-12-24",
+      "kp_max": 2.171153287093282,
+      "p_storm": 0.029349996644436563
+    },
+    {
+      "date": "2026-12-25",
+      "kp_max": 3.2583810010684364,
+      "p_storm": 0.15478131382199165
+    },
+    {
+      "date": "2026-12-26",
+      "kp_max": 3.161101619386431,
+      "p_storm": 0.11848421371361452
+    }
+  ]
+}
