@@ -1,0 +1,62 @@
+{
+  "model": "swcast-kp-baseline-v0",
+  "model_variant": "main",
+  "run_start": "2026-12-25T03:03:10.783114Z",
+  "inputs_last_data_time": "2026-12-25T03:00:00Z",
+  "l1_valid": true,
+  "l1_fallback_reason": null,
+  "l1_source": "SOLAR1",
+  "l1_density_2h_mean": 2.3516521739130436,
+  "l1_speed_2h_mean": 642.0547826086956,
+  "features": {
+    "1": {
+      "persistence": 5.333,
+      "recurrence": 3.667,
+      "climatology": 0.1232876712328767,
+      "l1_bz_gsm": 1.8619130434782607,
+      "l1_by_gsm": 4.230521739130435,
+      "l1_speed": 642.0547826086956,
+      "l1_dyn_pressure": 972857.33106,
+      "l1_newell": 4010.8926629629527
+    },
+    "2": {
+      "persistence": 5.333,
+      "recurrence": 2.0,
+      "climatology": 0.1232876712328767,
+      "l1_bz_gsm": 1.8619130434782607,
+      "l1_by_gsm": 4.230521739130435,
+      "l1_speed": 642.0547826086956,
+      "l1_dyn_pressure": 972857.33106,
+      "l1_newell": 4010.8926629629527
+    },
+    "3": {
+      "persistence": 5.333,
+      "recurrence": 1.667,
+      "climatology": 0.1232876712328767,
+      "l1_bz_gsm": 1.8619130434782607,
+      "l1_by_gsm": 4.230521739130435,
+      "l1_speed": 642.0547826086956,
+      "l1_dyn_pressure": 972857.33106,
+      "l1_newell": 4010.8926629629527
+    }
+  },
+  "artifacts_sha256": "41fecf0d96c3b799c24ce8cf0ec467976008cc2acf46b800eb5f9b89b4586e40",
+  "issue_time": "earliest verified RFC-3161 timestamp of this file (PREREGISTRATION \u00a76)",
+  "targets": [
+    {
+      "date": "2026-12-26",
+      "kp_max": 3.6996952997242976,
+      "p_storm": 0.07357287428950084
+    },
+    {
+      "date": "2026-12-27",
+      "kp_max": 2.9408931774134133,
+      "p_storm": 0.043397503550988425
+    },
+    {
+      "date": "2026-12-28",
+      "kp_max": 2.778320936698678,
+      "p_storm": 0.05787621906255975
+    }
+  ]
+}
