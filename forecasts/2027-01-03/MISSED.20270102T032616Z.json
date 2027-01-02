@@ -1,0 +1,6 @@
+{
+  "model": "swcast-kp-baseline-v0",
+  "run_start": "2027-01-02T03:26:16.235286Z",
+  "error_type": "ConnectTimeout",
+  "reason": "HTTPSConnectionPool(host='kp.gfz.de', port=443): Max retries exceeded with url: /app/json/?start=2026-01-01T03:26:16Z&end=2027-01-02T03:26:16Z&index=Kp&status=now (Caused by ConnectTimeoutError(<HTTPSConnection(host='kp.gfz.de', port=443) at 0x7fe7c5aeffb0>, 'Connection to kp.gfz.de timed out. (connect timeout=30)'))"
+}
